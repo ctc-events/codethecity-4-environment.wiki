@@ -10,6 +10,7 @@ A list of data sources that may be of use during Code the City - The Environment
 - [TellMeScotland](http://opendata.tellmescotland.gov.uk/) - Open Data APi for geo-coded public notices for Aberdeen, and elsewhere, featuring Planning, Licensing, Road Closures and others.
 
 ###Aberdeen / Aberdeenshire
+- [Aberdeen Air Quality Data](http://airquality.aberdeencity.gov.uk/)
 - [Aberdeen City Council's new Open Data repository (still being worked on) ](http://opendata.aberdeencity.gov.uk) 
 - [Aberdeen City Council's old Open Data page](http://data.aberdeencity.gov.uk) 
 - [Aberdeenshire Council Open Data](https://www.aberdeenshire.gov.uk/opendata/default.aspx)
