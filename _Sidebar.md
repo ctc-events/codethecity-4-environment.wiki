@@ -7,6 +7,7 @@
  - [Bio-diversity](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Bio-diversity)
  - [Flytipping - reducing the menace](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Flytipping---reducing-the-menace)
   - [Graffiti - a growing issue](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Graffiti:-a-growing-issue)
+  - [Overflowing bins and seagulls](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Overflowing-bins-and-seagulls)
  
 - [Schedule](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Schedule)
 - [Service design tools](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Service-Design-Tools)
