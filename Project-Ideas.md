@@ -1,4 +1,4 @@
-Whether you are attending the [Aberdeen](https://www.eventbrite.co.uk/e/codethecity-4-environment-tickets-16785390555) or [Edinburgh](https://www.eventbrite.com/e/codethecity-edinburgh-environment-tickets-16841252640) events, the projects for CodeTheCity 4 - The Environment are focused on improving access to services and improving the civic realm of our cities. 
+Whether you are attending the [Aberdeen](https://www.eventbrite.co.uk/e/codethecity-4-environment-tickets-16785390555) or [Edinburgh](https://www.eventbrite.com/e/codethecity-edinburgh-environment-tickets-16841252640) events, the projects for **CodeTheCity 4 - The Environment** are focused on improving access to services and improving the civic realm of our cities. 
 
 There is a  list of suggested project ideas on the right.
 
