@@ -1,5 +1,4 @@
-## Welcome to the wiki for 
-##CodeTheCity4 - The Environment
+##CodeTheCity4: The Environment - welcome to the wiki!
 
 Here you will find project ideas, data resources, and links to tools, tutorials and projects that may be useful during the weekend.
 
