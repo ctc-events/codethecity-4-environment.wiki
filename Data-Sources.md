@@ -1,4 +1,6 @@
-A list of data sources that may be of use during Code the City - The Environment.
+This is a list of data sources that may be of use during Code the City - The Environment.
+
+If you would like to suggest others please email ian_at_codethecity_dot_org and I'll add them.
 
 ## Open Government Data
 
