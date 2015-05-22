@@ -2,7 +2,6 @@
 
 - [Data sources](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Data-Sources) 
 - [Data tools](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Data-Tools) 
-
 - [Project ideas](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Project-Ideas) 
  - [Bio-diversity](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Bio-diversity)
  - [Flytipping - reducing the menace](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Flytipping---reducing-the-menace)
