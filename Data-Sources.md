@@ -7,6 +7,7 @@ A list of data sources that may be of use during Code the City - The Environment
 - [Scotland's Environment Data Discovery Tool](http://www.environment.scotland.gov.uk/get-interactive/discover-data/) 
 - [Scottish Indexes of Multiple Deprivation] (http://simd.opendatascotland.org/releases/2012/councils) - exemplary Linked Open Data site for Scotland, including a [tutorial](http://schools.opendatascotland.org/introduction)
 - [Scottish Environmental Protection Agency (SEPA) Linked Data sets[(http://data.sepa.org.uk/)
+- [Scottish Natural Heritage data - 40 datasets]( http://gateway.snh.gov.uk/natural-spaces/index.jsp)
 - [TellMeScotland](http://opendata.tellmescotland.gov.uk/) - Open Data APi for geo-coded public notices for Aberdeen, and elsewhere, featuring Planning, Licensing, Road Closures and others.
 
 ###Aberdeen / Aberdeenshire
