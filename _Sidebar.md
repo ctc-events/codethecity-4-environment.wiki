@@ -4,6 +4,7 @@
 - [Data tools](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Data-Tools) 
 - [Project ideas](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Project-Ideas) 
  - [Bio-diversity](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Bio-diversity)
+ - [EU Green ICT Charter](https://github.com/CodeTheCity/codethecity-4-environment/wiki/EU-ICT-Green-Charter) 
  - [Flytipping - reducing the menace](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Flytipping---reducing-the-menace)
   - [Graffiti - a growing issue](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Graffiti:-a-growing-issue)
   - [Overflowing bins and seagulls](https://github.com/CodeTheCity/codethecity-4-environment/wiki/Overflowing-bins-and-seagulls)
