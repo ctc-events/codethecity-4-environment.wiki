@@ -9,9 +9,12 @@ If you would like to suggest others please email ian_at_codethecity_dot_org and 
 
 ###UK-Wide
 - [National Biodiversity Network Data Sets](https://data.nbn.org.uk/Datasets)
+- [ONS Environmental data sets](http://www.ons.gov.uk/ons/taxonomy/index.html?nscl=Agriculture+and+Environment)
 
 ###Scotland-wide
+- [Health and Safety data](http://www.hse.gov.uk/search/search-results.htm?q=data#gsc.tab=0&gsc.q=data&gsc.page=1)
 - [Marine Interactive Mapping (apparently with data sets)](https://marinescotland.atkinsgeospatial.com/nmpi/)
+- [Scottish Government's Environmental Data list] (http://www.gov.scot/Topics/Statistics/Browse/Environment/Datasources/NationalandInternational)
 - [Scotland's Environment Data Discovery Tool](http://www.environment.scotland.gov.uk/get-interactive/discover-data/) 
 - [Scottish Indexes of Multiple Deprivation] (http://simd.opendatascotland.org/releases/2012/councils) - exemplary Linked Open Data site for Scotland, including a [tutorial](http://schools.opendatascotland.org/introduction)
 - [Scottish Environmental Protection Agency (SEPA) Linked Data sets[(http://data.sepa.org.uk/)
