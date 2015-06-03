@@ -4,7 +4,7 @@ If you would like to suggest others please email ian_at_codethecity_dot_org and 
 
 ## General data / sources
 - [Open addresses](https://alpha.openaddressesuk.org)
-
+- [SEPA data source list](http://www.environment.scotland.gov.uk/media/100376/ecohack-dataset-list.pdf) via [EcoHack](http://www.environment.scotland.gov.uk/hackathon/#Resources)
 ## Open Government Data
 
 ###UK-Wide
