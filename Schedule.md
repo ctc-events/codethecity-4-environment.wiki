@@ -51,7 +51,7 @@
 - 1pm – 2pm: Pizza lunch
 
 - 4 – 4.30pm: Teas and coffee
-6pm:  Close 
+- 6pm:  Close 
 
 
 ## FAQ
