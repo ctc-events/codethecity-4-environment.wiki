@@ -2,6 +2,7 @@
 
 ## Saturday 20th June
 
+## (Aberdeen Schedule - Edinburgh, see below)
 ### Morning
 - 08:30 Doors open, coffee and pastries
 - 09:00 Welcome and introductions
@@ -16,7 +17,7 @@
 ### Afternoon
 - 13:30 Back to work
 - 15:30	Lightening updates
-- 18:00 Pizza arrives
+- 18:00 Aberdeen - Pizza arrives 
 
 ### Goodnight
 - 21:00 Go get some beer / sleep
@@ -24,7 +25,7 @@
 ## Sunday 21st June
 
 ### Morning
-- 08:30 Doors open, more coffee and pastries
+- 08:30 Doors open, more coffee and pastries (Edinburgh from 09:00)
 
 #10:00 Lightening updates 
 
@@ -40,6 +41,18 @@
 
 ### Close
 - 16:00 Thank you 
+
+
+## Edinburgh Schedule where it differs from above)
+
+### Saturday 20th June & Sunday 21st June
+- 9am – 09:30am: Registration and breakfast (no reg on the Sunday so just a catch up)
+- 09:30am: kick off
+- 1pm – 2pm: Pizza lunch
+
+- 4 – 4.30pm: Teas and coffee
+6pm:  Close 
+
 
 ## FAQ
 
