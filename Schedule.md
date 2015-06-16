@@ -2,7 +2,7 @@
 
 ## Saturday 20th June
 
-## (Aberdeen Schedule - Edinburgh, see below)
+## (This is the Aberdeen Schedule. For Edinburgh's please see below)
 ### Morning
 - 08:30 Doors open, coffee and pastries
 - 09:00 Welcome and introductions
