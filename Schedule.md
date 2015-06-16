@@ -27,7 +27,7 @@
 ### Morning
 - 08:30 Doors open, more coffee and pastries (Edinburgh from 09:00)
 
-#10:00 Lightening updates 
+- 10:00 Lightening updates 
 
 - 10:15 Back to work
 
